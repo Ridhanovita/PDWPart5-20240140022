@@ -1,0 +1,58 @@
+body {
+    background-color: rgb(65, 1, 11);
+    background-repeat: no-repeat;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #2B050B;
+    margin: 0;
+    padding: 30px 20px;
+}
+
+#judul {
+    text-align: center;
+    font-size: 22pt;
+    background-color: #760025;
+    color: #F8E8E8;
+    padding: 12px 25px;
+    display: inline-block;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+    border: 1px solid #9A1B3A;
+    margin-bottom: 25px;
+}
+
+table {
+    background-color: rgb(214, 186, 186);
+    border-collapse: collapse; 
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+}
+
+#jdl {
+    background-color: #4A010D;
+    color: #F8E8E8;
+    text-align: center;
+    padding: 15px;
+    font-size: 16pt;
+    letter-spacing: 1.5px;
+}
+
+#member {
+    width: 100px; 
+    display: inline-block;
+    font-weight: bold;
+    margin: 5px 0;
+    color: #5C1522;
+}
+
+#mnama, #mposisi, #mtgl, #msub {
+    font-family: 'helvetica neue', helvetica, sans-serif;
+    text-transform: uppercase;
+    display: inline-block;
+    margin: 5px 0;
+}
+
+#mnama {
+    font-weight: bold;
+    color: #1A0004;
+}
